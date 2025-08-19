@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(248, 20%, 99%);
+  --foreground: hsl(210, 25%, 7.84%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(210, 25%, 7.84%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 7.84%);
+  --primary: hsl(217, 91%, 40%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 25%, 7.84%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(240, 1.96%, 90%);
+  --muted-foreground: hsl(210, 25%, 7.84%);
+  --accent: hsl(211, 51%, 92%);
+  --accent-foreground: hsl(217, 91%, 40%);
+  --destructive: hsl(0, 84%, 45%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(201, 30%, 90%);
+  --input: hsl(200, 23%, 97%);
+  --ring: hsl(203, 89%, 53%);
+  --chart-1: hsl(217, 91%, 40%);
+  --chart-2: hsl(160, 100%, 36%);
+  --chart-3: hsl(42, 92%, 56%);
+  --chart-4: hsl(147, 78%, 41%);
+  --chart-5: hsl(341, 75%, 50%);
+  --sidebar: hsl(180, 6.67%, 97%);
+  --sidebar-foreground: hsl(210, 25%, 7.84%);
+  --sidebar-primary: hsl(217, 91%, 40%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(211, 51%, 92%);
+  --sidebar-accent-foreground: hsl(217, 91%, 40%);
+  --sidebar-border: hsl(205, 25%, 90%);
+  --sidebar-ring: hsl(203, 89%, 53%);
+  
+  /* Custom colors for binary options app */
+  --success: hsl(159, 100%, 25%);
+  --success-foreground: hsl(0, 0%, 100%);
+  --danger: hsl(0, 84%, 45%);
+  --danger-foreground: hsl(0, 0%, 100%);
+  --bg-light: hsl(248, 20%, 99%);
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: hsl(0, 0%, 0%);
+  --foreground: hsl(200, 6.67%, 91%);
+  --card: hsl(228, 9.8%, 10%);
+  --card-foreground: hsl(0, 0%, 85%);
+  --popover: hsl(0, 0%, 0%);
+  --popover-foreground: hsl(200, 6.67%, 91%);
+  --primary: hsl(204, 88%, 52%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(195, 15%, 94%);
+  --secondary-foreground: hsl(210, 25%, 7.84%);
+  --muted: hsl(0, 0%, 9.41%);
+  --muted-foreground: hsl(210, 3.39%, 46%);
+  --accent: hsl(206, 70%, 7.84%);
+  --accent-foreground: hsl(204, 88%, 52%);
+  --destructive: hsl(0, 84%, 45%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 5.26%, 14%);
+  --input: hsl(208, 28%, 18%);
+  --ring: hsl(203, 89%, 53%);
+  --success: hsl(159, 100%, 25%);
+  --success-foreground: hsl(0, 0%, 100%);
+  --danger: hsl(0, 84%, 45%);
+  --danger-foreground: hsl(0, 0%, 100%);
+  --bg-light: hsl(228, 9.8%, 10%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-bg-light text-foreground;
+  }
+}
+
+/* Custom utility classes */
+.text-success {
+  color: var(--success);
+}
+
+.text-danger {
+  color: var(--danger);
+}
+
+.bg-success {
+  background-color: var(--success);
+}
+
+.bg-danger {
+  background-color: var(--danger);
+}
+
+.border-success {
+  border-color: var(--success);
+}
+
+.border-danger {
+  border-color: var(--danger);
+}
+
+.hover\:bg-success:hover {
+  background-color: var(--success);
+}
+
+.hover\:bg-danger:hover {
+  background-color: var(--danger);
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
